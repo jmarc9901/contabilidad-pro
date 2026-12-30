@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Empaquetado
+build/
+dist/
+installer_output/
+*.spec.bak
+
+# Datos locales / ejecución (nunca subir contabilidad real)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+config.json
+config_*.json
+perfiles.json
+backups/
+recibos/
+exportaciones/
+logs/
+*.log
+*.zip
+
+# Archivos locales / heredados (no forman parte del producto)
+contabilidad_legacy.py
+_archive_*.py
+GUIA_GESTION_MONETIZACION.txt
+
+# Entornos y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
