@@ -2,6 +2,6 @@
 # La aplicación funciona sin ellas (Tkinter y SQLite vienen con Python);
 # si faltan, muestra un mensaje claro cuando se usan PDF, logo o cifrado AES.
 
-Pillow>=10.0.0      # Logo en PDF e iconos
+Pillow>=13.0.0      # Logo en PDF e iconos
 reportlab>=4.0.0    # Recibos y reportes en PDF
 pyzipper>=0.3.6     # Cifrado AES-256 de respaldos portables .zip con contraseña
