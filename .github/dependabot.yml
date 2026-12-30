@@ -8,6 +8,12 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: "chore(deps)"
+    ignore:
+      # Pillow 13 exige Python >= 3.11 y la app declara soporte desde Python 3.10.
+      # En Python 3.11+ pip ya instala la última versión compatible; las alertas
+      # de seguridad de Dependabot no se ven afectadas por esta regla.
+      - dependency-name: "Pillow"
+        versions: [">=13.0.0"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
