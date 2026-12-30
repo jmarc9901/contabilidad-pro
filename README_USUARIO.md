@@ -151,4 +151,6 @@ Luego compile `installer\ContabilidadPro.iss` con Inno Setup 6+.
 
 Dependencias opcionales: `reportlab` (PDF de recibos, facturas y reportes), `pyzipper` (cifrado AES-256 de respaldos portables), `Pillow` (logo). La app funciona sin ellas y avisa con un mensaje claro cuando se necesitan.
 
+Desarrollado por **Juan Marcos Bravo Medina — JMarc**.
+
 Licencia: MIT (vea `LICENSE`).

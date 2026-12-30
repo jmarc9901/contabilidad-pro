@@ -5,7 +5,7 @@ from __future__ import annotations
 import tkinter as tk
 from tkinter import ttk
 
-from .. import __version__
+from .. import DESARROLLADOR, __version__
 from ..paths import data_dir, logs_dir
 from . import dialogs
 from .widgets import (
@@ -174,6 +174,13 @@ def abrir_acerca(app) -> None:
         bg=colors["bg_card"],
         fg=colors["text_secondary"],
     ).pack(anchor=tk.W)
+    tk.Label(
+        col,
+        text=f"Desarrollado por {DESARROLLADOR}",
+        font=(FONT, 9, "bold"),
+        bg=colors["bg_card"],
+        fg=colors["primary"],
+    ).pack(anchor=tk.W, pady=(2, 0))
 
     tk.Label(
         cont,
@@ -186,9 +193,10 @@ def abrir_acerca(app) -> None:
     ).pack(anchor=tk.W, pady=(16, 10))
 
     info = (
+        f"Desarrollador: {DESARROLLADOR}\n"
+        f"© 2026 {DESARROLLADOR} · Licencia MIT (uso libre y gratuito, vea LICENSE)\n"
         f"Carpeta de datos: {data_dir()}\n"
-        f"Registros (logs): {logs_dir()}\n"
-        "Licencia: MIT (uso libre y gratuito, vea LICENSE)\n\n"
+        f"Registros (logs): {logs_dir()}\n\n"
         "Componentes: Python + Tkinter + SQLite (incluidos en la app).\n"
         "Opcionales: reportlab (PDF), Pillow (iconos/logo), pyzipper (cifrado AES-256 de respaldos)."
     )
