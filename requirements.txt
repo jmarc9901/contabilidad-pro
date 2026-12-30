@@ -4,4 +4,4 @@
 
 Pillow>=10.0.0      # Logo en PDF e iconos
 reportlab>=5.2.0    # Recibos y reportes en PDF
-pyzipper>=0.3.6     # Cifrado AES-256 de respaldos portables .zip con contraseña
+pyzipper>=0.4.0     # Cifrado AES-256 de respaldos portables .zip con contraseña
