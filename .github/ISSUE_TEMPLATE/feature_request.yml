@@ -1,0 +1,38 @@
+name: Propuesta de mejora
+description: Idea o funcionalidad nueva para Contabilidad Pro
+title: "[Mejora] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Contabilidad Pro es **100 % offline, en español y sin cuentas en la nube**. Las propuestas que impliquen servidores o internet se valorarán solo si son opcionales y no afectan al funcionamiento sin conexión.
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué problema resuelve?
+      description: Describa la situación cotidiana que hoy le resulta difícil o incómoda.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: Cómo imagina la funcionalidad en la interfaz.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de espacio al que aplica
+      options:
+        - Todos
+        - Negocio / Empresa
+        - Personal / Hogar
+        - Inversiones / Cripto
+        - Otro
