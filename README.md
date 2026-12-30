@@ -4,6 +4,11 @@
 
 Aplicación de escritorio para Windows (Python + Tkinter + SQLite) pensada para personas que no saben de contabilidad: se escribe lo que pasó con palabras normales y la app se encarga del resto. Sin cuentas en la nube, sin suscripciones, sin internet y sin enviar datos a ningún servidor.
 
+[![CI](https://github.com/jmarc9901/contabilidad-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/jmarc9901/contabilidad-pro/actions/workflows/ci.yml)
+[![Última versión](https://img.shields.io/github/v/release/jmarc9901/contabilidad-pro?label=release)](https://github.com/jmarc9901/contabilidad-pro/releases/latest)
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)
+
 > Versión actual: **2.1.0** · Idioma: **español** · Licencia: **MIT**
 
 ---
@@ -305,6 +310,7 @@ C:\Users\<su_usuario>\AppData\Local\ContabilidadPro\
 | `config.json` / `config_<espacio>.json` | Preferencias de cada espacio |
 | `backups\` | Copias de seguridad (`backup_<fecha>.db` y `config_<fecha>.json`) |
 | `recibos\` | Recibos PDF generados |
+| `facturas\` | Facturas PDF generadas |
 | `exportaciones\` | Archivos CSV exportados / plantillas |
 | `logs\` | Registros de errores y actividad de la app |
 
@@ -315,6 +321,17 @@ En **Configuración → Abrir carpeta de datos** puede abrirla al instante.
 ---
 
 ## Instalación y uso
+
+### Descargar la versión lista para usar
+
+En [**Releases**](https://github.com/jmarc9901/contabilidad-pro/releases/latest) están los archivos de la última versión:
+
+- **`ContabilidadPro_Setup_2.1.0.exe`** — instalador para Windows (crea accesos directos y desinstalador; no borra sus datos al desinstalar).
+- **`Contabilidad Pro 2.1.0.exe`** — ejecutable portable; no requiere instalar Python ni nada más.
+- **`ContabilidadPro_2.1.0_portable.zip`** — ejecutable portable junto con este README, la guía de usuario, el manual, el historial de cambios y la licencia.
+- **`SHA256SUMS.txt`** — sumas SHA-256 para comprobar la integridad de las descargas (`certutil -hashfile <archivo> SHA256` en Windows).
+
+Los ejecutables no están firmados con un certificado de código: Windows SmartScreen puede pedir confirmación la primera vez («Más información → Ejecutar de todas formas»). El código fuente es público y puede compilarlo usted mismo (vea «Compilar el ejecutable y el instalador»).
 
 ### Requisitos
 
