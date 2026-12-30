@@ -9,7 +9,7 @@ Aplicación de escritorio para Windows (Python + Tkinter + SQLite) pensada para 
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)
 
-> Versión actual: **2.1.0** · Idioma: **español** · Licencia: **MIT**
+> Versión actual: **2.1.1** · Idioma: **español** · Licencia: **MIT** · Desarrollado por **Juan Marcos Bravo Medina — JMarc**
 
 ---
 
@@ -326,9 +326,9 @@ En **Configuración → Abrir carpeta de datos** puede abrirla al instante.
 
 En [**Releases**](https://github.com/jmarc9901/contabilidad-pro/releases/latest) están los archivos de la última versión:
 
-- **`ContabilidadPro_Setup_2.1.0.exe`** — instalador para Windows (crea accesos directos y desinstalador; no borra sus datos al desinstalar).
-- **`Contabilidad.Pro.2.1.0.exe`** — ejecutable portable; no requiere instalar Python ni nada más (GitHub sustituye los espacios del nombre por puntos al publicar el archivo; dentro del ZIP se llama `Contabilidad Pro 2.1.0.exe`).
-- **`ContabilidadPro_2.1.0_portable.zip`** — ejecutable portable junto con este README, la guía de usuario, el manual, el historial de cambios y la licencia.
+- **`ContabilidadPro_Setup_2.1.1.exe`** — instalador para Windows (crea accesos directos y desinstalador; no borra sus datos al desinstalar).
+- **`Contabilidad.Pro.2.1.1.exe`** — ejecutable portable; no requiere instalar Python ni nada más (GitHub sustituye los espacios del nombre por puntos al publicar el archivo; dentro del ZIP se llama `Contabilidad Pro 2.1.1.exe`).
+- **`ContabilidadPro_2.1.1_portable.zip`** — ejecutable portable junto con este README, la guía de usuario, el manual, el historial de cambios y la licencia.
 - **`SHA256SUMS.txt`** — sumas SHA-256 para comprobar la integridad de las descargas (`certutil -hashfile <archivo> SHA256` en Windows).
 
 Los ejecutables no están firmados con un certificado de código: Windows SmartScreen puede pedir confirmación la primera vez («Más información → Ejecutar de todas formas»). El código fuente es público y puede compilarlo usted mismo (vea «Compilar el ejecutable y el instalador»).
@@ -379,7 +379,7 @@ pip install -r requirements.txt -r requirements-dev.txt
 pyinstaller "Contabilidad Pro.spec"
 ```
 
-El ejecutable queda en `dist\Contabilidad Pro.exe`. Después compile `installer\ContabilidadPro.iss` con **Inno Setup 6+** para generar `installer_output\ContabilidadPro_Setup_2.1.0.exe`.
+El ejecutable queda en `dist\Contabilidad Pro.exe`. Después compile `installer\ContabilidadPro.iss` con **Inno Setup 6+** para generar `installer_output\ContabilidadPro_Setup_2.1.1.exe`.
 
 El instalador incluye el ejecutable, el logo, `README.md`, `README_USUARIO.md`, `LICENSE` y `docs\MANUAL.md`, y recuerda al desinstalar que los datos del usuario permanecen en `%LOCALAPPDATA%\ContabilidadPro`.
 
@@ -438,6 +438,8 @@ Contabilidad Pro/
 
 ---
 
-## Licencia
+## Autor y licencia
+
+Desarrollado por **Juan Marcos Bravo Medina — JMarc**.
 
 MIT. Vea [LICENSE](LICENSE).

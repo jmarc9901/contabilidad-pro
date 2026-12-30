@@ -2,8 +2,8 @@
 ; Requiere: Inno Setup 6+ y el .exe generado con PyInstaller en dist\
 
 #define MyAppName "Contabilidad Pro"
-#define MyAppVersion "2.1.0"
-#define MyAppPublisher "JMarc"
+#define MyAppVersion "2.1.1"
+#define MyAppPublisher "Juan Marcos Bravo Medina (JMarc)"
 #define MyAppExeName "Contabilidad Pro.exe"
 
 [Setup]
@@ -24,9 +24,10 @@ SolidCompression=yes
 WizardStyle=modern
 PrivilegesRequired=admin
 ArchitecturesInstallIn64BitMode=x64compatible
-VersionInfoVersion=2.1.0.0
+VersionInfoVersion=2.1.1.0
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription=Contabilidad simple, offline y en español
+VersionInfoCopyright=© 2026 Juan Marcos Bravo Medina (JMarc)
 
 [Languages]
 Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"

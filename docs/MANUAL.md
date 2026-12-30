@@ -605,3 +605,7 @@ Edite o cree el movimiento desde la lista de **Ingresos** o **Egresos**: elija l
 - **Ganancia / Pérdida**: diferencia entre el valor actual y lo invertido.
 - **Cierre de mes**: bloqueo de un mes para evitar cambios accidentales.
 - **Auditoría**: registro de las acciones importantes realizadas en la app.
+
+---
+
+Desarrollado por **Juan Marcos Bravo Medina — JMarc** · Licencia MIT.

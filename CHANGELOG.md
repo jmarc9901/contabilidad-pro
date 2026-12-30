@@ -2,6 +2,20 @@
 
 Todas las versiones notables de **Contabilidad Pro** se documentan en este archivo.
 
+## [2.1.1] — 2026
+
+Versión de mantenimiento. Conserva todos los datos y la compatibilidad con la 2.1.0.
+
+### Añadido
+
+- La ventana **«Acerca de»** (menú Ayuda, Configuración → Ayuda → «Acerca de…», `F1` → «Acerca de» y paleta `Ctrl+K`) muestra al desarrollador: **Juan Marcos Bravo Medina — JMarc**, con aviso de copyright.
+
+### Cambiado
+
+- Versión `2.1.1` en la aplicación, el instalador y los ejecutables publicados.
+- El instalador muestra al autor completo en sus propiedades y en el desinstalador (`Juan Marcos Bravo Medina (JMarc)`), y el copyright del ejecutable incluye el nombre completo.
+- `LICENSE` y la documentación (`README.md`, `README_USUARIO.md`) acreditan a **Juan Marcos Bravo Medina — JMarc**.
+
 ## [2.1.0] — 2026
 
 Versión «operaciones completas». Resuelve los límites funcionales de la versión 2.0 sin perder el enfoque 100 % offline, en español y compatible con los datos existentes (esquema de base de datos v5, migración automática).
