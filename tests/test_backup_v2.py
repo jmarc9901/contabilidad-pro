@@ -68,6 +68,9 @@ def test_portable_sin_password_manifiesto_y_roundtrip(tmp_path):
         manifiesto = json.loads(z.read("manifest.json"))
         assert manifiesto["encrypted"] is False
         assert manifiesto["files"]["contabilidad.db"]["sha256"]
+        assert manifiesto["schema_version"] == db.SCHEMA_VERSION
+        assert manifiesto["has_config"] is True
+        assert "config.json" in nombres
     assert backup.leer_manifiesto_portable(dest)["app"] == "Contabilidad Pro"
 
     models.crear_ingreso("2024-01-07", "Extra", 7, "Otros")
