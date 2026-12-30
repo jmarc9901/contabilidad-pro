@@ -327,7 +327,7 @@ En **Configuración → Abrir carpeta de datos** puede abrirla al instante.
 En [**Releases**](https://github.com/jmarc9901/contabilidad-pro/releases/latest) están los archivos de la última versión:
 
 - **`ContabilidadPro_Setup_2.1.0.exe`** — instalador para Windows (crea accesos directos y desinstalador; no borra sus datos al desinstalar).
-- **`Contabilidad Pro 2.1.0.exe`** — ejecutable portable; no requiere instalar Python ni nada más.
+- **`Contabilidad.Pro.2.1.0.exe`** — ejecutable portable; no requiere instalar Python ni nada más (GitHub sustituye los espacios del nombre por puntos al publicar el archivo; dentro del ZIP se llama `Contabilidad Pro 2.1.0.exe`).
 - **`ContabilidadPro_2.1.0_portable.zip`** — ejecutable portable junto con este README, la guía de usuario, el manual, el historial de cambios y la licencia.
 - **`SHA256SUMS.txt`** — sumas SHA-256 para comprobar la integridad de las descargas (`certutil -hashfile <archivo> SHA256` en Windows).
 
