@@ -45,6 +45,16 @@ Versión «operaciones completas». Resuelve los límites funcionales de la vers
 
 - La tasa de cambio acepta el formato hispano (`1.080,5`) igual que el resto de montos.
 - Los diálogos nuevos (`FormDialog` con fecha, factura) calculan su tamaño tras construir el contenido para no recortar botones.
+- Los respaldos internos y portables incluyen siempre la configuración efectiva, aunque el usuario todavía no la haya guardado (se generan los valores por defecto); el manifiesto portable registra la versión real del esquema (`db.SCHEMA_VERSION`).
+- El instalador usa un icono `.ico` válido generado desde el logo (`installer/logo.ico`) y muestra icono de desinstalación; Inno Setup ya no rechaza el PNG.
+
+### Infraestructura, pruebas y comunidad
+
+- CI en GitHub Actions (Windows, Python 3.12 y 3.13) con `permissions: contents: read`, cancelación de ejecuciones obsoletas y versiones actuales de `actions/checkout` y `actions/setup-python`.
+- Rama `main` protegida: PR obligatorio, verificaciones de CI obligatorias, conversaciones resueltas, historial lineal, sin *force push* ni borrado (también para administradores).
+- Alertas de vulnerabilidades, actualizaciones automáticas de seguridad y análisis de secretos con protección de inserción habilitados.
+- **Dependabot** semanal para `pip` y `github-actions`; mínimos actualizados a `reportlab>=5.2.0`, `pyzipper>=0.4.0`, `pytest>=9.2.0` y `pyinstaller>=6.22.3` (Pillow se mantiene en `>=10.0.0` para conservar el soporte de Python 3.10).
+- `SECURITY.md`, `CONTRIBUTING.md`, plantilla de pull request, plantillas de issues, `.gitattributes` y `README.md` con insignias y enlaces de descarga.
 
 ### Notas de compatibilidad
 
