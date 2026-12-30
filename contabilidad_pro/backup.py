@@ -132,11 +132,16 @@ def crear_backup(etiqueta: str = "", mantener: Optional[int] = None, incluir_con
     db.backup_to(dest, src)
     if incluir_config:
         cfg = config_path()
-        if cfg.exists():
-            try:
+        try:
+            if not cfg.exists():
+                # Garantiza que el respaldo incluya la configuración efectiva
+                # aunque el usuario aún no la haya guardado (load_config la
+                # crea con los valores por defecto).
+                _leer_config_actual()
+            if cfg.exists():
                 shutil.copy2(cfg, _config_backup_path(dest))
-            except OSError:
-                pass
+        except OSError:
+            pass
     if not etiqueta and mantener is None:
         cfg_dict = _leer_config_actual()
         try:
@@ -265,21 +270,23 @@ def exportar_portable(destino: Any, password: str = "", incluir_config: bool = T
     cfg_bytes: Optional[bytes] = None
     if incluir_config:
         cfg = config_path()
-        if cfg.exists():
-            try:
+        try:
+            if not cfg.exists():
+                _leer_config_actual()
+            if cfg.exists():
                 data = json.loads(cfg.read_text(encoding="utf-8"))
                 # Nunca incluir la contraseña maestra en el respaldo.
                 if isinstance(data, dict):
                     data.pop("backup_password", None)
                 cfg_bytes = json.dumps(data, indent=2, ensure_ascii=False).encode("utf-8")
-            except (OSError, json.JSONDecodeError):
-                cfg_bytes = None
+        except (OSError, json.JSONDecodeError):
+            cfg_bytes = None
 
     manifest = {
         "app": "Contabilidad Pro",
         "version": _version_app(),
         "created_at": dt.datetime.now().isoformat(timespec="seconds"),
-        "schema_version": 4,
+        "schema_version": int(getattr(db, "SCHEMA_VERSION", 0)),
         "files": {_DB_NAME: {"sha256": _sha256(db_bytes), "size": len(db_bytes)}},
         "has_config": cfg_bytes is not None,
         "encrypted": bool(password),
